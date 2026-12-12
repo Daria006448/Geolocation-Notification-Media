@@ -1,0 +1,36 @@
+{
+  "name": "geolocation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "webpack server --mode development",
+    "build": "webpack --mode production",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Daria006448/Geolocation-Notification-Media.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Daria006448/Geolocation-Notification-Media/issues"
+  },
+  "homepage": "https://github.com/Daria006448/Geolocation-Notification-Media#readme",
+  "devDependencies": {
+    "@babel/core": "^8.1.7",
+    "@babel/preset-env": "^8.1.5",
+    "babel-jest": "^30.5.2",
+    "babel-loader": "^10.1.1",
+    "css-loader": "^7.1.5",
+    "html-loader": "^5.1.0",
+    "html-webpack-plugin": "^5.6.8",
+    "jest": "^30.5.2",
+    "mini-css-extract-plugin": "^2.10.2",
+    "webpack": "^5.113.0",
+    "webpack-cli": "^7.3.3",
+    "webpack-dev-server": "^6.2.1"
+  }
+}
